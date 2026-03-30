@@ -1,0 +1,25 @@
+<form id="form-cadastro" class="form">
+    <div class="field">
+        <label>Nome:</label>
+        <input type="text" id="nome" required>
+    </div>
+    
+    <div class="field">
+        <label>Email:</label>
+        <input type="email" id="email" required>
+        <span class="error-msg">Email inválido</span>
+    </div>
+
+    <div class="field">
+        <label>Senha (mín. 6 chars):</label>
+        <input type="password" id="senha" required>
+    </div>
+
+    <div class="field">
+        <label>Confirmar Senha:</label>
+        <input type="password" id="confirmar-senha" required>
+        <span class="error-msg">As senhas não coincidem</span>
+    </div>
+
+    <button type="submit">Cadastrar</button>
+</form>
